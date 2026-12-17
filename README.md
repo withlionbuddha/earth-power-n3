@@ -179,3 +179,10 @@ AI 생성 결과를 그대로 완성품으로 간주하지 않으며, 기능 완
 
 - **React 개발 프로젝트**: [withlionbuddha/earth-power-n3](https://github.com/withlionbuddha/earth-power-n3)
 - **서버 구성 재사용**: [withlionbuddha/nginx-vite-tomcat-env](https://github.com/withlionbuddha/nginx-vite-tomcat-env)
+
+
+## 국제화와 현지화
+
+상단 언어 선택에서 한국어·영어·중국어 간체를 즉시 전환할 수 있습니다. 초기값은 브라우저 언어를 참고하며, 선택은 현재 브라우저에 저장합니다. 메뉴, 책 화면, 예시 콘텐츠, 화면 리더 레이블과 숫자·요일 표기를 함께 바꿉니다. 입력한 대화나 로그인 정보는 번역하지 않습니다. 문구는 `src/i18n/locales.ts`에서 관리합니다.
+
+검증: `node --test tests/i18n.test.mjs`, `npm run lint`, `npm run build`.
