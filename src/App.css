@@ -525,3 +525,5 @@ html,body,#root,.app-shell,.book-zone,.book,.book-page {overscroll-behavior:none
   .bottom-menu .menu-login {width:calc(var(--home-start, 50%) - 5px);}
   .bottom-menu .menu-links {left:var(--home-start, 50%);right:3px;}
 }
+
+.language-select{font:inherit;font-size:13px;color:var(--theme-ink,#25392e);background:var(--theme-paper,#f7f4e8);border:1px solid currentColor;border-radius:8px;padding:6px 8px;max-width:110px;flex-shrink:0}.language-select:focus-visible{outline:2px solid #b47e50;outline-offset:3px}

@@ -1,3 +1,4 @@
+import { useLocale } from '../i18n/context'
 import { useEffect, useRef, useState } from 'react'
 import type { FormEvent, RefObject } from 'react'
 import { login } from '../services/authService'
@@ -16,6 +17,7 @@ export default function BottomMenu({
   goScreen,
   overviewRef,
 }: BottomMenuProps) {
+  const { t } = useLocale()
   const [loginId, setLoginId] = useState('')
   const [loginPassword, setLoginPassword] = useState('')
   const [loginStage, setLoginStage] = useState<'id' | 'password' | 'authenticated'>('id')
@@ -75,17 +77,17 @@ export default function BottomMenu({
   }
 
   return (
-    <nav ref={dockRef} className="bottom-menu" aria-label="Main navigation">
+    <nav ref={dockRef} className="bottom-menu" aria-label={t("Main navigation")}>
       <div className="menu-login">
         <span className="menu-mark" aria-label="Earth Power">e.</span>
         <form className="login-form" onSubmit={submitLogin}>
           <div className="login-field">
             <input
               ref={loginInputRef}
-              aria-label={loginStage === 'password' ? 'Password' : 'Login ID'}
+              aria-label={loginStage === 'password' ? t('Password') : t('Login ID')}
               autoComplete={loginStage === 'password' ? 'current-password' : 'username'}
               type={loginStage === 'password' ? 'password' : 'text'}
-              placeholder={loginStage === 'password' ? 'Password' : loginStage === 'authenticated' ? loginId : 'Login ID'}
+              placeholder={loginStage === 'password' ? t('Password') : loginStage === 'authenticated' ? loginId : t('Login ID')}
               value={loginStage === 'password' ? loginPassword : loginStage === 'authenticated' ? '' : loginId}
               onFocus={() => setLoginNotice('')}
               onChange={event => {
@@ -104,15 +106,15 @@ export default function BottomMenu({
                   loginInputRef.current?.focus()
                 }}
               >
-                {loginNotice}
+                {t(loginNotice)}
               </span>
             )}
           </div>
           <button
             type="submit"
             disabled={loginBusy || loginStage === 'authenticated'}
-            aria-label={loginStage === 'id' ? 'Continue to password' : 'Sign in'}
-            title={loginStage === 'id' ? 'Next' : 'Sign in'}
+            aria-label={loginStage === 'id' ? t('Continue to password') : t('Sign in')}
+            title={loginStage === 'id' ? t('Next') : t('Sign in')}
           >
             ↵
           </button>
@@ -126,15 +128,15 @@ export default function BottomMenu({
             className={current === s.id ? 'active' : ''}
             onClick={() => {
               navigate(s.id)
-              goScreen(i)
+              goScreen(0)
             }}
           >
             <small>0{i + 1}</small>
-            <span>{s.label}</span>
+            <span>{t(s.label)}</span>
           </button>
         ))}
       </div>
-      <span className="menu-end">EXPLORE &nbsp; ✳</span>
+      <span className="menu-end">{t("EXPLORE")} &nbsp; ✳</span>
     </nav>
   )
 }
