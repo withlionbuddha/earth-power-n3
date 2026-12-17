@@ -179,3 +179,8 @@ AI 생성 결과를 그대로 완성품으로 간주하지 않으며, 기능 완
 
 - **React 개발 프로젝트**: [withlionbuddha/earth-power-n3](https://github.com/withlionbuddha/earth-power-n3)
 - **서버 구성 재사용**: [withlionbuddha/nginx-vite-tomcat-env](https://github.com/withlionbuddha/nginx-vite-tomcat-env)
+
+
+## 통화 메모
+
+상단의 **통화 메모**에서 로컬 파일을 선택해 재생하고 제목·다음 할 일·기한을 직접 기록할 수 있습니다. 완료 필터와 JSON 내보내기를 지원합니다. 메모는 현재 브라우저에만 저장되며 오디오는 저장하거나 전송하지 않습니다. AI 전사나 서버 API 연결은 이 변경에 포함하지 않습니다.

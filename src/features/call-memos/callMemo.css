@@ -1,0 +1,26 @@
+.call-memo-dialog{box-sizing:border-box;width:min(calc(100% - 24px),840px);max-height:min(90dvh,820px);padding:clamp(16px,4vw,28px);border:1px solid #294d3930;border-radius:22px;background:#fbfaf4;color:#25392e;box-shadow:0 24px 100px #14271b50;overflow:auto;overscroll-behavior:contain}
+.call-memo-dialog::backdrop{background:#13231a9e}
+.call-memo-open{flex-shrink:0;padding:7px 10px;border-radius:999px;border:1px solid currentColor;background:transparent;color:var(--theme-ink,#2f4032);font-weight:700;font-size:12px;white-space:nowrap}
+.call-memo-heading,.call-memo-list-head,.call-memo-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.call-memo-heading h2,.call-memo-list h3,.call-memo-kicker{margin:0}
+.call-memo-kicker{font-size:10px;letter-spacing:.16em;color:#45634d;font-weight:700}
+.call-memo-intro{margin:9px 0;font-size:14px}
+.call-memo-privacy{padding:10px 12px;background:#eaf0e4;border-radius:10px;font-size:13px;margin:0 0 14px}
+.call-memo-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.call-memo-editor,.call-memo-list{padding:14px;border:1px solid #d5ded0;border-radius:14px;background:#fff;min-width:0}
+.call-memo-editor{display:grid;gap:9px;align-content:start}
+.call-memo-editor details{font-size:13px;border:1px solid #d5ded0;border-radius:9px;padding:8px 10px}
+.call-memo-editor details label,.call-memo-editor audio{display:block;margin-top:8px}
+.call-memo-editor input[type=file],.call-memo-editor audio{max-width:100%}
+.call-memo-editor textarea{width:100%;min-height:76px;border:1px solid #748873;border-radius:8px;padding:8px;font:inherit;resize:vertical}
+.call-memo-editor textarea:focus-visible,.call-memo-editor summary:focus-visible{outline:2px solid #b47e50;outline-offset:3px}
+.call-memo-text-label{font-size:13px;font-weight:650}
+.call-memo-list h3 small{display:block;font-size:12px;font-weight:500}
+.call-memo-filters{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}
+.call-memo-list ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.call-memo-list li{border:1px solid #d5ded0;border-radius:9px;padding:8px;overflow-wrap:anywhere}
+.call-memo-list li label{display:flex;align-items:flex-start;gap:7px}
+.call-memo-list li p{margin:4px 0;white-space:pre-wrap;font-size:14px}
+.call-memo-meta,.call-memo-empty,.call-memo-status{font-size:12px}
+.call-memo-status{min-height:18px;margin-bottom:0}
+@media(max-width:650px){.call-memo-layout{grid-template-columns:minmax(0,1fr)}}
